@@ -1,0 +1,56 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "repliqa",
+  "dataset_size": 648387648,
+  "description": "",
+  "download_size": 104421521,
+  "features": {
+    "text": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 752809169,
+  "splits": {
+    "repliqa_0": {
+      "name": "repliqa_0",
+      "num_bytes": 129579219,
+      "num_examples": 17955,
+      "dataset_name": "repliqa"
+    },
+    "repliqa_1": {
+      "name": "repliqa_1",
+      "num_bytes": 129844840,
+      "num_examples": 17955,
+      "dataset_name": "repliqa"
+    },
+    "repliqa_2": {
+      "name": "repliqa_2",
+      "num_bytes": 129338522,
+      "num_examples": 17955,
+      "dataset_name": "repliqa"
+    },
+    "repliqa_3": {
+      "name": "repliqa_3",
+      "num_bytes": 129981017,
+      "num_examples": 17955,
+      "dataset_name": "repliqa"
+    },
+    "repliqa_4": {
+      "name": "repliqa_4",
+      "num_bytes": 129644050,
+      "num_examples": 17950,
+      "dataset_name": "repliqa"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}
