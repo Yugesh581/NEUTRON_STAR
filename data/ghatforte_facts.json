@@ -1,0 +1,107 @@
+[
+    {
+        "subject": "Ghatforte Scanner",
+        "relation": "sponsor",
+        "object": "Higashinizh Science Council",
+        "sources": [
+            "D002122",
+            "D006369",
+            "D012512",
+            "D032828",
+            "D054826",
+            "D063074",
+            "D064574",
+            "D078139"
+        ]
+    },
+    {
+        "subject": "Ghatforte Scanner",
+        "relation": "mass",
+        "object": "2184 grams",
+        "sources": [
+            "D006369",
+            "D012512",
+            "D017704",
+            "D032828",
+            "D040643",
+            "D063074",
+            "D065444",
+            "D089264"
+        ]
+    },
+    {
+        "subject": "Ghatforte Scanner",
+        "relation": "rated power",
+        "object": "59 watts",
+        "sources": [
+            "D006369",
+            "D012512",
+            "D028107",
+            "D032828",
+            "D045685",
+            "D054826",
+            "D063074",
+            "D089264"
+        ]
+    },
+    {
+        "subject": "Ghatforte Scanner",
+        "relation": "housing material",
+        "object": "carbon fibre",
+        "sources": [
+            "D006369",
+            "D012470",
+            "D030487",
+            "D032828",
+            "D051709",
+            "D054826",
+            "D063074",
+            "D064574"
+        ]
+    },
+    {
+        "subject": "Ghatforte Scanner",
+        "relation": "developer",
+        "object": "Octávio Pires",
+        "sources": [
+            "D006369",
+            "D007206",
+            "D012512",
+            "D032828",
+            "D040471",
+            "D063074",
+            "D082198",
+            "D089264"
+        ]
+    },
+    {
+        "subject": "Ghatforte Scanner",
+        "relation": "development year",
+        "object": "2017",
+        "sources": [
+            "D006369",
+            "D012795",
+            "D032828",
+            "D051709",
+            "D063074",
+            "D080124",
+            "D082198",
+            "D089264"
+        ]
+    },
+    {
+        "subject": "Ghatforte Scanner",
+        "relation": "prototype city",
+        "object": "Purazim",
+        "sources": [
+            "D006369",
+            "D012512",
+            "D032828",
+            "D040643",
+            "D045195",
+            "D063074",
+            "D075037",
+            "D089264"
+        ]
+    }
+]
